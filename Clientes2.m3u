@@ -1,9 +1,9 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://i.ibb.co/LX99WdH7/192.png" group-title="General",PANDONETTV VIP
-https://live20.bozztv.com/giatvplayout7/giatv-208170/playlist.m3u8
+https://live20.bozztv.com/giatvplayout7/giatv-208170/playlist.m3u8ññ
 #EXTINF:-1 tvg-logo="https://i.ibb.co/twh0GgvR/Utool-20250401-224313622.png" group-title="General",KIKE NAVALA PERIODISTA 
 https://live20.bozztv.com/giatvplayout7/giatv-209405/playlist.m3u8
-d="133dtv.co" tvg-logo="https://i.imgur.com/uNzmYn9.png" group-title="Colombia",Citytv
+‎#EXTINF:-1 tvg-id="133dtv.co" tvg-logo="https://i.imgur.com/uNzmYn9.png" group-title="Colombia",Citytv
 ‎http://138.121.15.230:8081/CITY-TV/index.m3u8
 ‎#EXTINF:-1 tvg-id="Canal.Tro.sv" group-title="Colombia",Canal TRO
 ‎https://g10.bemtv.cn/STREAM/1659/playlist.m3u8
