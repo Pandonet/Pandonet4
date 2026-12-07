@@ -1,0 +1,57 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://i.ibb.co/LX99WdH7/192.png" group-title="General",PANDONETTV VIP
+https://live20.bozztv.com/giatvplayout7/giatv-208170/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/twh0GgvR/Utool-20250401-224313622.png" group-title="General",KIKE NAVALA PERIODISTA 
+https://live20.bozztv.com/giatvplayout7/giatv-209405/playlist.m3u8
+d="133dtv.co" tvg-logo="https://i.imgur.com/uNzmYn9.png" group-title="Colombia",Citytv
+‎http://138.121.15.230:8081/CITY-TV/index.m3u8
+‎#EXTINF:-1 tvg-id="Canal.Tro.sv" group-title="Colombia",Canal TRO
+‎https://g10.bemtv.cn/STREAM/1659/playlist.m3u8
+‎#EXTINF:-1 tvg-id="Canal.13.de.Colombia.(Trece).sv" group-title="Colombia",Canal Trece
+‎https://g10.bemtv.cn/STREAM/22595/playlist.m3u8
+‎#EXTINF:-1 tvg-id="Canal.Teleislas.sv" group-title="Colombia",Teleislas
+‎http://181.78.211.244:8005/play/a08d/index.m3u8
+‎#EXTINF:-1 tvg-id="Canal.Zoom.co" tvg-logo="https://www.coolstreaming.us/img/ch/ima41384406574.jpg" group-title="Colombia",Zoom
+‎http://138.121.15.230:8081/ZOOM/index.m3u8
+‎#EXTINF:-1 tvg-id="16mvstr.pe" tvg-logo="https://i.imgur.com/jp4IxIn.png" group-title="Perú",Willax
+‎http://190.93.224.42/WILLAX/index.m3u8
+‎#EXTINF:-1 tvg-id="2mvstr.pe" tvg-logo="https://i.imgur.com/PBLumj8.png" group-title="Perú",Latina
+‎http://190.93.224.42/LATINA/index.m3u8
+‎#EXTINF:-1 tvg-id="475" tvg-logo="https://i.imgur.com/SDhlh83.png" group-title="Perú",RPP TV
+‎http://190.93.224.42/RPP/index.m3u8
+‎#EXTINF:-1 tvg-id="4mvstr.pe" tvg-logo="https://i.imgur.com/0qEWYWQ.png" group-title="Perú",América TV
+‎http://190.93.224.42/AMERICA-TV/index.m3u8
+‎#EXTINF:-1 tvg-id="195dtv.pe" tvg-logo="https://i.imgur.com/BmeHpWf.png" group-title="Perú",Panamericana
+‎http://190.93.224.42/PANAMERICANA/index.m3u8
+‎#EXTINF:-1 tvg-id="8563mvstr.pe" tvg-logo="https://i.imgur.com/OpkpqIc.png" group-title="Perú",Exitosa
+‎http://190.93.224.42/EXITOSA/index.m3u8
+‎#EXTINF:-1 tvg-id="197dtv.pe" tvg-logo="https://i.imgur.com/Q0L105U.png" group-title="Perú",TV Perú
+‎http://190.93.224.42/TV-PERU/index.m3u8
+‎#EXTINF:-1 tvg-id="8559mvstr.pe" tvg-logo="https://i.imgur.com/nSnspv8.png" group-title="Perú",ATV+
+‎http://190.93.224.42/ATV-PLUS/index.m3u8
+‎#EXTINF:-1 tvg-id="9mvstr.pe" tvg-logo="https://i.imgur.com/uaXIown.png" group-title="Perú",ATV
+‎http://190.93.224.42/ATV/index.m3u8
+‎#EXTINF:-1 tvg-id="656" tvg-logo="https://i.imgur.com/U4eDtQk.png" group-title="Perú",PBO
+‎http://190.93.224.42/PBO/index.m3u8
+‎#EXTINF:-1 tvg-id="8573dtv.pe" tvg-logo="https://i.imgur.com/UoGuekN.png" group-title="Perú",La Tele
+‎http://190.93.224.42/LA-TELE/index.m3u8
+‎#EXTINF:-1 tvg-id="198dtv.pe" tvg-logo="https://i.imgur.com/MJmGtGN.png" group-title="Perú",Global Television
+‎http://190.93.224.42/GLOBAL/index.m3u8
+‎#EXTINF:-1 tvg-id="2047mvstr.pe" tvg-logo="https://i.imgur.com/YWt5g54.png" group-title="Perú",USMP TV
+‎http://190.93.224.42/USMP/index.m3u8
+‎#EXTINF:-1 tvg-id="181dtv.ec" group-title="Ecuador",TC Television
+‎http://157.100.248.242:8080/TCTelevisionHD/index.m3u8
+‎#EXTINF:-1 tvg-id="1" tvg-logo="https://76ded2a6c6.cbaul-cdnwnd.com/8efa10c166d2365aa4db93a551426d02/200000073-7644e76450/Televicentro-Ecuador-TVC-en-vivo-Online.png" group-title="Ecuador",TVC
+‎http://157.100.248.242:8080/TVCHD/index.m3u8
+‎#EXTINF:-1 tvg-id="185dtv.ec" group-title="Ecuador",RTS
+‎http://157.100.248.242:8080/RTSHD/index.m3u8
+‎#EXTINF:-1 tvg-id="180dtv.ec" group-title="Ecuador",Teleamazonas
+‎http://157.100.248.242:8080/TeleamazonasHD/index.m3u8
+‎#EXTINF:-1 tvg-id="182dtv.ec" group-title="Ecuador",Ecuavisa
+‎https://g10.bemtv.cn/STREAM/11613/playlist.m3u8
+‎#EXTINF:-1 tvg-id="lch3095.ecu" tvg-logo="https://i.imgur.com/6rfHSwq.png" group-title="Ecuador",Oromar
+‎https://stream.oromar.tv/hls/oromartv_low/index.m3u8
+‎#EXTINF:-1 tvg-id="183dtv.ec" group-title="Ecuador",Gamavision
+‎https://g10.bemtv.cn/STREAM/719/playlist.m3u8
+‎#EXTINF:-1 tvg-id="187dtv.ec" group-title="Ecuador",Ecuador TV
+‎https://g10.bemtv.cn/STREAM/905/playlist.m3u8
